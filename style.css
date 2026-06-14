@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+#navbar{
+    height:59px;
+    display:flex;
+    align-items: center;
+    top: 0px;
+    position: sticky;
+}
+ #navbar ul{
+    display:flex;
+ }
+#navbar::before{
+    content: "";
+    background-color:#000000;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    opacity: 0.4;
+    z-index: -1;
+}
+
+ #navbar ul li{
+list-style: none;
+font-size: 1.3rem;
+}
+#navbar ul li a{
+    color: white;
+    font-family: Georgia;
+    font-style: bold;
+    display: block;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+#navbar ul li a:hover{
+    color: rgb(27, 4, 4);
+    background-color: rgb(237, 227, 227);
+    font-family: Georgia;
+    font-style: bold;
+    display: block;
+    padding: 3px 22px;
+    border-radius:20px;
+    text-decoration: none;
+}
+#home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3px 200px;
+    align-items: center;
+    height: 709PX;
+}
+#home::before{
+    content:"";
+    position:absolute;
+    background-image: url(finance.jpg);
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    height: 728px;
+    opacity: 0.89;
+} 
+#home.h1{
+    color: rgb(13, 7, 0);
+    text-align: center;
+    font-size: 3rem;
+    font-family: IMPACT ,'Arial Narrow Bold', sans-serif;
+}
+#home.p{
+color: rgba(12, 0, 0, 0.77);
+text-align: center;
+margin: 5px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 1.5rem;
+}
+#INFO{
+    width: 100%;
+    height: AUTO;
+}
+#INFO .container{
+    width:80%;
+    display:block;
+    margin: 0px auto;
+    padding: 50px 0px;
+}
+.container .title{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.container .title h1{
+    font-size: 3rem;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #000000;
+    text-align: center;
+}
+ .container .title h1::after{
+    content: "";
+    height: 5px;
+    width:100px;
+    background-color: #d4c8c8;
+    border-radius: 25px;
+    display: block;
+    margin: auto;
+} 
+.content{
+    width: 55% ;
+}
+.image-section{
+    float: right;
+    width: 40%
+}
+.image-section img{
+    width: auto;
+    height: 250px;
+}
+.content .article p{
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #000000;
+}  
+#primaryCenter{ 
+    font-size: 3rem;
+    padding: 22px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    margin: 30px;
+}
+ #primaryCenter::after{
+    content: "";
+    height: 5px;
+    width:100px;
+    background-color: #d4c8c8;
+    border-radius: 25px;
+    display: block;
+    margin: auto;
+} 
+ #secondaryCenter{
+    font-size: 2.8rem ;
+    padding: 12px;
+    font-family: Impact;
+}
+#services{
+    display: flex;
+    margin:0px;
+    text-align: center;
+}
+#services .box{
+    border: 2px solid black;
+    width: 100%;
+    padding: 34px;
+    margin: 3px 6px;
+    border-radius: 28px;
+    background: #d4c8c8;
+}
+#services .box img{
+    height: 180px;
+    margin: auto;
+    display: block;
+    width: 100%;
+} 
+ #services2{
+    display: flex;
+    margin: 0px;
+    text-align: center;
+}
+#services2 .box2{
+    border: 2px solid black;
+    width: 100%;
+    padding: 34px;
+    margin: 3px 6px;
+    border-radius: 28px;
+    background: #d4c8c8;
+}
+#services2 .box2 img{
+    height: 180px;
+    margin: auto;
+    display: block;
+    width: 100%;
+}
+#contact{
+    position: relative;
+}
+#contact::before{
+    content: "";
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.7;
+    background: url("bgimage1.jpg");
+    background-size: cover;
+}
+#contact-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom:34px ;
+}
+#contact-box input,
+#contact-box textarea{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 9px;
+    font-size: 1.1rem;
+}
+#contact-box form{
+    width: 40%;
+}
+#contact-box label{
+    font-size: 1.3rem;
+} 
+footer{
+    background-color: #000000;
+    color: white;
+    padding: 9px 20px;
+    text-align: center;
+} 
+
